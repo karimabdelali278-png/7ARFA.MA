@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7arfa.ma</title>
+<meta name="claude:search" content="Homepage of 7arfa.ma, a local marketplace in Laâyoune, Morocco that connects customers with artisans and young job seekers with work. Search and filter demo artisans and jobs, switch between Arabic, French and English. Green and orange startup look, similar to a service marketplace. All data shown is demo data.">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe6;--sf:#fffdf8;--bd:#ddd3c1;--tx:#1b2a22;--mu:#66726a;--g:#1f4d3a;--gd:#143626;--gs:#e1ece5;--o:#e8772e;--ot:#1b1208;--sd:#f4efe6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121613;--sf:#1b211d;--bd:#2c352f;--tx:#eef2ec;--mu:#9aa79d;--g:#3d8a64;--gs:#1f2f26;--o:#f08a3c}}
+:root[data-theme="dark"]{--bg:#121613;--sf:#1b211d;--bd:#2c352f;--tx:#eef2ec;--mu:#9aa79d;--g:#3d8a64;--gs:#1f2f26;--o:#f08a3c}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Tajawal,system-ui,sans-serif}
+h1,h2,h3,.logo,.imp b,.steps .card::before{font-family:"Reem Kufi",Tajawal,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.w{max-width:1120px;margin-inline:auto;padding-inline:20px}
+section{padding-block:56px}
+h1,h2,h3{line-height:1.25;margin:0}
+h2{font-size:clamp(26px,3.6vw,36px);font-weight:700;margin-bottom:8px}
+h2::before,.tag::before{content:"";display:inline-block;width:.62em;height:.62em;margin-inline-end:.45em;background:var(--o);clip-path:polygon(50% 0,61.5% 22.3%,85.4% 14.6%,77.7% 38.5%,100% 50%,77.7% 61.5%,85.4% 85.4%,61.5% 77.7%,50% 100%,38.5% 77.7%,14.6% 85.4%,22.3% 61.5%,0 50%,22.3% 38.5%,14.6% 14.6%,38.5% 22.3%)}
+.sub{color:var(--mu);margin:0 0 28px;max-width:60ch}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:700;font-size:24px;color:var(--g)}.logo b{color:var(--o)}
+.links{display:flex;gap:18px;margin-inline-start:auto;font-weight:500}
+.links a{color:var(--mu)}.links a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;padding:10px 20px;font:700 15px Tajawal,sans-serif;cursor:pointer;min-height:44px}
+.bg{background:var(--g);color:#fff}.bo{background:var(--o);color:var(--ot)}.bl{background:var(--sf);color:var(--tx);border:1px solid var(--bd)}
+select,input{font:inherit;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;min-height:44px}
+.lang{padding:6px 8px}
+.hw{background:var(--gd);color:var(--sd);overflow:hidden}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding-block:56px 100px}
+.tag{display:block;color:var(--o);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(40px,7vw,78px);font-weight:700;line-height:1.15}
+.hero p{font-size:19px;color:#c4d6ca;max-width:46ch;margin:18px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hw .bl{background:transparent;color:var(--sd);border:1px solid rgba(244,239,230,.5)}
+.vis{position:relative}
+.art{display:block;width:100%;max-width:460px;margin-inline:auto}
+.float{position:absolute;inset-inline-start:0;bottom:8px;background:var(--sf);color:var(--tx);border-radius:12px;padding:10px 14px;box-shadow:0 12px 30px rgba(0,0,0,.3);font-weight:700;display:flex;gap:10px;align-items:center}
+.sr{padding-block:0;margin-top:-34px;position:relative}
+.sbar{display:flex;gap:10px;flex-wrap:wrap;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+.sbar input{flex:1 1 220px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{background:transparent;border:1.5px solid var(--g);border-radius:6px;padding:6px 16px;cursor:pointer;font:700 15px Tajawal,sans-serif;color:var(--g);min-height:44px}
+.chip[aria-pressed="true"]{background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px}
+article.v{border-top:5px solid var(--g)}article.p{border-top:5px solid var(--bd)}
+.who{display:flex;gap:12px;align-items:center}
+.av{width:52px;height:52px;border-radius:14px;background:var(--gs);color:var(--g);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.card h3{font-size:19px}.mu{color:var(--mu);font-size:14px}
+.badge{font-size:13px;font-weight:700;border-radius:6px;padding:1px 10px;width:fit-content}
+.badge.v{background:var(--gs);color:var(--g)}.badge.p{background:#fdebd9;color:#7a3d0a}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:n}
+.steps .card{background:transparent;border:0;border-top:2px solid var(--tx);border-radius:0;padding-inline:0}
+.steps .card::before{counter-increment:n;content:counter(n);font-size:52px;color:var(--o);line-height:1}
+html[lang="ar"] .steps .card::before{content:counter(n,arabic-indic)}
+.trust{background:var(--gd);color:#fff;border-radius:20px;padding:32px}
+.trust .mu,.trust p{color:#cfe0d5}
+.trust .grid{margin-top:20px}
+.trust .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18)}
+.imp{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.imp div{border-top:3px solid var(--o);padding-top:10px}
+.imp b{display:block;font-size:44px;font-weight:700;color:var(--g);line-height:1.2}
+.demo{font-size:13px;color:var(--mu);margin-top:12px}
+footer{border-top:1px solid var(--bd);padding-block:28px;color:var(--mu)}
+footer .w{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:16px;flex-wrap:wrap;margin-inline-start:auto}
+.empty{grid-column:1/-1;text-align:center;color:var(--mu);padding:28px;border:1px dashed var(--bd);border-radius:12px}
+#toast{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:420px;margin-inline:auto;background:var(--tx);color:var(--bg);padding:12px 16px;border-radius:10px;display:none;z-index:20;text-align:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-block:40px 90px}.art{max-width:280px}.links{display:none}.nav .lg{margin-inline-start:auto}.steps{grid-template-columns:1fr}.imp{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="#top">7arfa<b>.ma</b></a>
+<nav class="links" aria-label="Main"><a href="#top" data-i="h"></a><a href="#artisans" data-i="a"></a><a href="#jobs" data-i="w"></a><a href="#how" data-i="hw"></a><a href="#trust" data-i="ab"></a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select>
+<button class="btn bg lg" data-i="lg" onclick="demo()"></button>
+</div></header>
+<main id="top">
+<div class="hw"><div class="w hero">
+<div>
+<span class="tag" data-i="tag"></span>
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<div class="cta"><a class="btn bo" href="#artisans" data-i="c1"></a><a class="btn bl" href="#jobs" data-i="c2"></a></div>
+</div>
+<div class="vis" aria-hidden="true">
+<svg class="art" viewBox="0 0 400 400"><g transform="translate(200 200)" fill="none" stroke-width="2.5"><g stroke="#e8772e"><rect x="-165" y="-165" width="330" height="330"/><rect x="-165" y="-165" width="330" height="330" transform="rotate(45)"/></g><g stroke="#f4efe6" opacity=".55"><rect x="-115" y="-115" width="230" height="230"/><rect x="-115" y="-115" width="230" height="230" transform="rotate(45)"/></g><g stroke="#f4efe6" opacity=".25"><rect x="-68" y="-68" width="136" height="136"/><rect x="-68" y="-68" width="136" height="136" transform="rotate(45)"/></g><circle r="46" fill="#e8772e" stroke="none"/><text y="19" text-anchor="middle" font-family="Reem Kufi,sans-serif" font-size="58" font-weight="700" fill="#1b1208" stroke="none">7</text></g></svg>
+<div class="float"><span class="av" style="width:36px;height:36px;font-size:14px">HB</span><span>Hamid · ★ 4.8</span></div>
+</div>
+</div></div>
+<section class="sr"><div class="w">
+<div class="sbar" role="search"><input id="q" type="search" data-ph="ph"><select id="cat" aria-label="Category"></select><button class="btn bo" id="go" data-i="go"></button></div>
+<div class="chips" id="chips"></div>
+</div></section>
+<section id="artisans"><div class="w">
+<h2 data-i="ft"></h2><p class="sub" id="cnt"></p>
+<div class="grid" id="list"></div>
+<p class="demo" data-i="note"></p>
+</div></section>
+<section id="how"><div class="w">
+<h2 data-i="hwt"></h2><p class="sub"></p>
+<div class="steps">
+<div class="card"><h3 data-i="s1"></h3><span class="mu" data-i="s1d"></span></div>
+<div class="card"><h3 data-i="s2"></h3><span class="mu" data-i="s2d"></span></div>
+<div class="card"><h3 data-i="s3"></h3><span class="mu" data-i="s3d"></span></div>
+</div></div></section>
+<section id="jobs"><div class="w">
+<h2 data-i="jt"></h2><p class="sub" data-i="js"></p>
+<div class="sbar" style="margin-bottom:16px"><select id="jty" aria-label="Type"></select><select id="jcat" aria-label="Category"></select></div>
+<div class="grid" id="jl"></div>
+</div></section>
+<section id="trust"><div class="w"><div class="trust">
+<h2 data-i="tt"></h2><p data-i="ts"></p>
+<div class="grid">
+<div class="card"><h3 data-i="t1"></h3><span data-i="t1d"></span></div>
+<div class="card"><h3 data-i="t2"></h3><span data-i="t2d"></span></div>
+<div class="card"><h3 data-i="t3"></h3><span data-i="t3d"></span></div>
+</div></div></div></section>
+<section><div class="w">
+<h2 data-i="it"></h2>
+<div class="imp"><div><b>120</b><span data-i="i1"></span></div><div><b>840</b><span data-i="i2"></span></div><div><b>36</b><span data-i="i3"></span></div><div><b>96%</b><span data-i="i4"></span></div></div>
+<p class="demo" data-i="idemo"></p>
+</div></section>
+</main>
+<footer><div class="w"><span class="logo">7arfa<b>.ma</b></span><span data-i="loc"></span>
+<nav><a href="#trust" data-i="ab"></a><a href="#top" data-i="ct" onclick="demo()"></a><a href="#how" data-i="fq"></a><a href="#top" data-i="tm" onclick="demo()"></a><a href="#top" data-i="pv" onclick="demo()"></a></nav></div></footer>
+<div id="toast" role="status"></div>
+<script>
+const T={
+ar:{h:"الرئيسية",a:"لقا حرفي",w:"لقا خدمة",hw:"كيفاش خدام",ab:"من نحن",lg:"دخول / تسجيل",tag:"العيون – الساقية الحمراء",h1:"الحرفة ديالك تستاهل توصل بعيد.",hp:"7arfa.ma كتجمعك بأفضل الحرفيين والفرص المهنية المحلية، بسهولة وثقة.",c1:"لقا حرفي",c2:"لقا خدمة",ph:"ابحث عن خدمة، اسم حرفي أو حي",all:"كل الخدمات",go:"بحث",ft:"حرفيون مختارون",res:"حرفي",none:"ما لقينا حتى حرفي بهاد البحث. جرب خدمة أخرى أو حي آخر.",view:"عرض الملف",ver:"موثّق",pen:"في انتظار التوثيق",done:"خدمة منجزة",from:"من",cur:"درهم",note:"بيانات تجريبية: الأسماء والأرقام للعرض فقط.",hwt:"كيفاش خدام",s1:"اكتشف",s1d:"قلّب على الحرفي المناسب حسب الخدمة والحي والتقييم.",s2:"تواصل",s2d:"صيفط طلبك، وحدد التاريخ، وناقش التفاصيل مباشرة.",s3:"سالي الخدمة",s3d:"تم الإنجاز، قيّم الحرفي وساعد الآخرين يختارو.",jt:"فرص شغل للشباب",js:"من 18 حتى 35 عام؟ تصفح الفرص القريبة منك وقدّم بسهولة.",jall:"كل الأنواع",ft1:"دوام كامل",pt:"دوام جزئي",ap:"قدّم الآن",as:"متدرب",tt:"الثقة والأمان",ts:"كل شيء شفاف قبل ما تقرر.",t1:"توثيق الحرفيين",t1d:"ما كيظهر حتى حرفي «موثّق» إلا بعد موافقة الإدارة على وثائقه.",t2:"تقييمات الزبناء",t2d:"التقييمات كتجي فقط من خدمات منجزة فعلاً.",t3:"ملفات واضحة",t3d:"الأثمنة التقريبية والخبرة والأحياء كلها مبينة.",it:"الأثر",i1:"حرفي مسجل",i2:"خدمة منجزة",i3:"فرصة شغل",i4:"رضا الزبناء",idemo:"أرقام تجريبية إلى حين توفر إحصائيات حقيقية.",loc:"العيون، المغرب",ct:"اتصل بنا",fq:"أسئلة شائعة",tm:"الشروط",pv:"الخصوصية",demo:"نسخة تجريبية: التسجيل والتقديم غير مفعّلين بعد."},
+fr:{h:"Accueil",a:"Trouver un artisan",w:"Trouver du travail",hw:"Comment ça marche",ab:"À propos",lg:"Connexion / Inscription",tag:"Laâyoune – Sakia El Hamra",h1:"Votre savoir-faire mérite d’aller loin.",hp:"7arfa.ma vous connecte aux meilleurs artisans et aux opportunités d’emploi locales, simplement et en confiance.",c1:"Trouver un artisan",c2:"Trouver du travail",ph:"Service, nom d’artisan ou quartier",all:"Tous les services",go:"Rechercher",ft:"Artisans à la une",res:"artisan(s)",none:"Aucun artisan ne correspond. Essayez un autre service ou quartier.",view:"Voir le profil",ver:"Vérifié",pen:"Vérification en attente",done:"services réalisés",from:"dès",cur:"MAD",note:"Données de démonstration : noms et chiffres fictifs.",hwt:"Comment ça marche",s1:"Découvrir",s1d:"Cherchez l’artisan idéal par service, quartier et note.",s2:"Échanger",s2d:"Envoyez votre demande, choisissez la date, précisez le besoin.",s3:"Faire le travail",s3d:"Une fois fait, notez l’artisan pour aider les autres.",jt:"Opportunités pour les jeunes",js:"De 18 à 35 ans ? Parcourez les offres près de chez vous.",jall:"Tous types",ft1:"Temps plein",pt:"Temps partiel",ap:"Postuler",as:"Apprenti",tt:"Confiance et sécurité",ts:"Tout est transparent avant de décider.",t1:"Artisans vérifiés",t1d:"Le badge « Vérifié » n’apparaît qu’après approbation de l’administration.",t2:"Avis clients",t2d:"Seuls les services réellement réalisés peuvent être notés.",t3:"Profils transparents",t3d:"Tarifs indicatifs, expérience et quartiers visibles.",it:"Notre impact",i1:"artisans inscrits",i2:"services réalisés",i3:"offres d’emploi",i4:"clients satisfaits",idemo:"Chiffres de démonstration, en attendant des statistiques réelles.",loc:"Laâyoune, Maroc",ct:"Contact",fq:"FAQ",tm:"Conditions",pv:"Confidentialité",demo:"Démo : inscription et candidatures pas encore actives."},
+en:{h:"Home",a:"Find an Artisan",w:"Find Work",hw:"How It Works",ab:"About Us",lg:"Login / Sign Up",tag:"Laâyoune – Sakia El Hamra",h1:"Your craft deserves to go far.",hp:"7arfa.ma connects you with the best local artisans and job opportunities, simply and with trust.",c1:"Find an Artisan",c2:"Find Work",ph:"Service, artisan name or neighborhood",all:"All services",go:"Search",ft:"Featured artisans",res:"artisan(s)",none:"No artisan matches. Try another service or neighborhood.",view:"View profile",ver:"Verified",pen:"Pending verification",done:"services completed",from:"from",cur:"MAD",note:"Demo data: names and figures are fictional.",hwt:"How it works",s1:"Discover",s1d:"Find the right artisan by service, neighborhood and rating.",s2:"Connect",s2d:"Send your request, pick a date and share the details.",s3:"Get the job done",s3d:"Once finished, rate the artisan to help others choose.",jt:"Jobs for young people",js:"Aged 18 to 35? Browse openings near you.",jall:"All types",ft1:"Full-time",pt:"Part-time",ap:"Apply",as:"Trainee",tt:"Trust & safety",ts:"Everything is transparent before you decide.",t1:"Verified artisans",t1d:"The “Verified” badge only appears after administrator approval.",t2:"Customer reviews",t2d:"Only completed services can be reviewed.",t3:"Transparent profiles",t3d:"Indicative prices, experience and areas are all visible.",it:"Our impact",i1:"registered artisans",i2:"completed services",i3:"job opportunities",i4:"customer satisfaction",idemo:"Demo figures until real statistics are available.",loc:"Laâyoune, Morocco",ct:"Contact",fq:"FAQ",tm:"Terms",pv:"Privacy",demo:"Demo: sign-up and applications aren’t live yet."}
+};
+const C={plumbing:["🚰","سباكة","Plomberie","Plumbing"],electricity:["⚡","كهرباء","Électricité","Electricity"],carpentry:["🪚","نجارة","Menuiserie","Carpentry"],painting:["🎨","صباغة","Peinture","Painting"],construction:["🧱","بناء","Construction","Construction"],mechanics:["🔧","ميكانيك","Mécanique","Mechanics"],cleaning:["🧼","تنظيف","Nettoyage","Cleaning"],tailoring:["🧵","خياطة","Couture","Tailoring"]};
+const A=[["Hamid El Bakkali","plumbing","Hay Al Massira",4.8,124,"v",80],["Khadija Ouchen","tailoring","Hay Al Wifaq",4.9,86,"v",60],["Brahim Lamine","electricity","Colomina",4.7,98,"v",100],["Salek Maalainine","carpentry","Hay Al Qods",4.6,61,"p",120],["Mohamed Salem","painting","Al Farah",4.8,143,"v",70],["Fatimetou Baba","cleaning","Hay Al Matar",4.5,52,"v",50]];
+const J=[["electricity","ft"],["painting","pt"],["cleaning","ft"],["tailoring","pt"],["plumbing","ft"]];
+const I={ar:0,fr:1,en:2};
+let L="ar",cat="",$=s=>document.querySelector(s);
+const t=k=>T[L][k]||k,cn=c=>C[c][I[L]+1];
+function demo(){const e=$("#toast");e.textContent=t("demo");e.style.display="block";clearTimeout(demo.h);demo.h=setTimeout(()=>e.style.display="none",3200)}
+function opts(el,first,keep){const v=keep||el.value;el.innerHTML=`<option value="">${first}</option>`+Object.keys(C).map(c=>`<option value="${c}">${cn(c)}</option>`).join("");el.value=v||""}
+function chips(){$("#chips").innerHTML=Object.keys(C).map(c=>`<button class="chip" aria-pressed="${cat===c}" data-c="${c}">${cn(c)}</button>`).join("");$("#chips").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=cat===b.dataset.c?"":b.dataset.c;$("#cat").value=cat;chips();list()})}
+function list(){const q=$("#q").value.trim().toLowerCase();cat=$("#cat").value;
+const r=A.filter(a=>(!cat||a[1]===cat)&&(!q||(a[0]+a[2]+cn(a[1])).toLowerCase().includes(q)));
+$("#cnt").textContent=r.length+" "+t("res");
+$("#list").innerHTML=r.length?r.map(a=>`<article class="card ${a[5]}"><div class="who"><span class="av">${a[0].split(" ").map(x=>x[0]).slice(0,2).join("")}</span><div><h3>${a[0]}</h3><span class="mu">${cn(a[1])} · ${a[2]}</span></div></div><span class="badge ${a[5]}">${a[5]==="v"?"✓ "+t("ver"):t("pen")}</span><div class="row"><span>★ ${a[3]} <span class="mu">· ${a[4]} ${t("done")}</span></span></div><div class="row"><span class="mu">${t("from")} ${a[6]} ${t("cur")}</span><button class="btn bl" onclick="demo()">${t("view")}</button></div></article>`).join(""):`<div class="empty">${t("none")}</div>`}
+function jobs(){const ty=$("#jty").value,c=$("#jcat").value;
+const r=J.filter(j=>(!ty||j[1]===ty)&&(!c||j[0]===c));
+$("#jl").innerHTML=r.length?r.map(j=>`<article class="card"><h3>${cn(j[0])} – ${t("as")}</h3><span class="mu">${t("loc")} · ${j[1]==="ft"?t("ft1"):t("pt")}</span><button class="btn bg" onclick="demo()">${t("ap")}</button></article>`).join(""):`<div class="empty">${t("none")}</div>`}
+function apply(){document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
+opts($("#cat"),t("all"),cat);opts($("#jcat"),t("all"));
+const jt=$("#jty"),v=jt.value;jt.innerHTML=`<option value="">${t("jall")}</option><option value="ft">${t("ft1")}</option><option value="pt">${t("pt")}</option>`;jt.value=v;
+chips();list();jobs();document.title="7arfa.ma"}
+$("#lang").onchange=e=>{L=e.target.value;apply()};
+$("#go").onclick=list;$("#q").oninput=list;$("#cat").onchange=()=>{cat=$("#cat").value;chips();list()};
+$("#jty").onchange=jobs;$("#jcat").onchange=jobs;
+apply();
+</script>
+</body>
+</html>
